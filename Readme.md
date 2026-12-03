@@ -25,7 +25,7 @@ Dokumentation
 
 **Zitieren**  
 <!-- CITATION_START: {"citation_style": "apa", "markdown_style": "plain"} -->
-Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.20154327](https://doi.org/10.5281/zenodo.20154327)
+Robert Koch-Institut. (2026). COVID-19-Fälle in Deutschland [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.24772121](https://doi.org/10.5281/zenodo.24772121)
 <!-- CITATION_END -->
 
 
